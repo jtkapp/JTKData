@@ -1,9 +1,20 @@
 {
  "id": "yogini",
  "title": "योगिनी दशा र अन्तर्दशा फल",
- "ver": 2,
+ "ver": 3,
  "autolist": true,
  "schema": "dasha.items[8]={nam,kism,swami,varsha,chino,saakshi,artha,vyakhya,…}; antar: <दशा>-<अन्तर> कुञ्जी (१-१…८-८ मध्ये ६२)",
- "parts": [],
+ "parts": [
+  {
+   "file": "antar.json.bin",
+   "bytes": 7062,
+   "sha1": "42e4885c331f35c27b4200f55f1acbb0f34d54f7"
+  },
+  {
+   "file": "dasha.json.bin",
+   "bytes": 3325,
+   "sha1": "d9b9a600debb46e1e59a23bda1c93e1c9e52fbe6"
+  }
+ ],
  "note": "सबै भाग Vault ले ताला लगाएको .bin (नाम: <फायल>.json.bin)"
 }

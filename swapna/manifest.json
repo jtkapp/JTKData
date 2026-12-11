@@ -1,9 +1,50 @@
 {
  "id": "swapna",
  "title": "स्वप्न फल — स्वप्नकमलाकर र पारम्परिक",
- "ver": 2,
+ "ver": 3,
  "autolist": true,
  "schema": "meta{vishaya[],vastu[]}; shastra=नियम/विषयगत श्लोक(vishaya,artha,mula,khanda,slok); phal=सपना-फल(sapana,phal,artha,vastu[],mula,khanda,slok,granth); paramparik=(sapana,phal,vastu[])",
- "parts": [],
+ "parts": [
+  {
+   "file": "meta.json.bin",
+   "bytes": 826,
+   "sha1": "0f798f4e03057623afa34dcabf35a59f1bbd4c3b"
+  },
+  {
+   "file": "paramparik-01.json.bin",
+   "bytes": 3997,
+   "sha1": "21be84c970f1a177cf3f30be1bba1f923b14823d"
+  },
+  {
+   "file": "phal-01.json.bin",
+   "bytes": 12990,
+   "sha1": "d08e725f70c990e09419a4f41d54b2302fb322f1"
+  },
+  {
+   "file": "phal-02.json.bin",
+   "bytes": 13073,
+   "sha1": "92b9a7e57c57ab0c0ea8fa4a3dc69fef8d06d91b"
+  },
+  {
+   "file": "phal-03.json.bin",
+   "bytes": 12775,
+   "sha1": "09c20d89d48fccebf7a9705fdb939438e5d22b11"
+  },
+  {
+   "file": "phal-04.json.bin",
+   "bytes": 10211,
+   "sha1": "fcfd5fafe315e0234b58fd17eb6dee4fad96d712"
+  },
+  {
+   "file": "shastra-01.json.bin",
+   "bytes": 15060,
+   "sha1": "7c3f03337697ebe805bc81b459c7fd18a015121b"
+  },
+  {
+   "file": "shastra-02.json.bin",
+   "bytes": 6203,
+   "sha1": "cf9a3449e8c115dc72ba5969c40b1ca6562ad2b9"
+  }
+ ],
  "note": "सबै भाग Vault ले ताला लगाएको .bin (नाम: <फायल>.json.bin)"
 }

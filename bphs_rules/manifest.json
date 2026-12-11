@@ -1,9 +1,75 @@
 {
  "id": "bphs_rules",
  "title": "BPHS — कुण्डलीसँग मिलाउने गणना-नियम",
- "ver": 2,
+ "ver": 3,
  "autolist": true,
  "schema": "rules[<अध्याय>-<श्लोक>(a|b)] = {s: सर्त-रूख(and/or/t/ko…), kism: शुभ|अशुभ|भङ्ग|लक्षण|विधि, adh, slok, ad?, vy?}",
  "note": "बटनको कोड-शब्दावली: t=प्रकार, ko=कारक (su mo ma me ju ve sa ra ke, l1..l12=भावेश, saumya/papa) · सबै भाग Vault ले ताला लगाएको .bin (नाम: <फायल>.json.bin)",
- "parts": []
+ "parts": [
+  {
+   "file": "r01.json.bin",
+   "bytes": 6917,
+   "sha1": "5e0b411225f1a93c21692f66ead89fd5496720b2"
+  },
+  {
+   "file": "r02.json.bin",
+   "bytes": 7066,
+   "sha1": "ea3489f168ce44b01f05e90a4f983b6c0e93551e"
+  },
+  {
+   "file": "r03.json.bin",
+   "bytes": 5509,
+   "sha1": "b7b24cbb2b6fb9098bacb2ab13218ac3601d827d"
+  },
+  {
+   "file": "r04.json.bin",
+   "bytes": 5343,
+   "sha1": "587dbabd4339ee0b6790dbcdd330209c043739fe"
+  },
+  {
+   "file": "r05.json.bin",
+   "bytes": 5397,
+   "sha1": "dd75d76ec1c8b7cd8d98fb6c82c087c058dc1ede"
+  },
+  {
+   "file": "r06.json.bin",
+   "bytes": 6684,
+   "sha1": "d989d7e13a564eba840982eaea4554f93114b98b"
+  },
+  {
+   "file": "r07.json.bin",
+   "bytes": 5364,
+   "sha1": "f37d78a0bcf1356fa92c036f642f45f769bf6ac2"
+  },
+  {
+   "file": "r08.json.bin",
+   "bytes": 3959,
+   "sha1": "a076a881fc2bd073acdeb266b531884c405057fb"
+  },
+  {
+   "file": "r09.json.bin",
+   "bytes": 3830,
+   "sha1": "535474a7a4660a98c736aa21f05a8d4884fa6f72"
+  },
+  {
+   "file": "r10.json.bin",
+   "bytes": 3880,
+   "sha1": "19a419b7ee518ecb36d2faa3b0b1b64b418a63f0"
+  },
+  {
+   "file": "r11.json.bin",
+   "bytes": 5435,
+   "sha1": "7147cb30fe82f2fef9b39148cec8db17ec4eca4c"
+  },
+  {
+   "file": "r12.json.bin",
+   "bytes": 6309,
+   "sha1": "d6e16d39651043333f092a6117c642019d4acd38"
+  },
+  {
+   "file": "r13.json.bin",
+   "bytes": 2951,
+   "sha1": "2255f13b109a3db1589b2f97fd213864f7b9341c"
+  }
+ ]
 }

@@ -5,25 +5,25 @@
   {
    "id": "bphs",
    "title": "बृहत् पाराशर होरा शास्त्र — श्लोक, अर्थ, व्याख्या",
-   "ver": 2,
-   "files": 0,
-   "bytes": 0,
+   "ver": 3,
+   "files": 151,
+   "bytes": 1459286,
    "manifest": "bphs/manifest.json"
   },
   {
    "id": "bphs_bhavesh",
    "title": "भावेश फल (भावेश × भाव) — श्लोक, अर्थ, व्याख्या",
-   "ver": 2,
-   "files": 0,
-   "bytes": 0,
+   "ver": 3,
+   "files": 6,
+   "bytes": 67223,
    "manifest": "bphs_bhavesh/manifest.json"
   },
   {
    "id": "bphs_rules",
    "title": "BPHS — कुण्डलीसँग मिलाउने गणना-नियम",
-   "ver": 2,
-   "files": 0,
-   "bytes": 0,
+   "ver": 3,
+   "files": 13,
+   "bytes": 68644,
    "manifest": "bphs_rules/manifest.json"
   },
   {
@@ -45,33 +45,33 @@
   {
    "id": "phaladipika",
    "title": "फलदीपिका — दशाफल, गोचरफल, योग",
-   "ver": 2,
-   "files": 0,
-   "bytes": 0,
+   "ver": 3,
+   "files": 3,
+   "bytes": 10423,
    "manifest": "phaladipika/manifest.json"
   },
   {
    "id": "samudrik",
    "title": "सामुद्रिक शास्त्र — अङ्ग-लक्षण र फल",
-   "ver": 2,
-   "files": 0,
-   "bytes": 0,
+   "ver": 3,
+   "files": 4,
+   "bytes": 23237,
    "manifest": "samudrik/manifest.json"
   },
   {
    "id": "swapna",
    "title": "स्वप्न फल — स्वप्नकमलाकर र पारम्परिक",
-   "ver": 2,
-   "files": 0,
-   "bytes": 0,
+   "ver": 3,
+   "files": 8,
+   "bytes": 75135,
    "manifest": "swapna/manifest.json"
   },
   {
    "id": "yogini",
    "title": "योगिनी दशा र अन्तर्दशा फल",
-   "ver": 2,
-   "files": 0,
-   "bytes": 0,
+   "ver": 3,
+   "files": 2,
+   "bytes": 10387,
    "manifest": "yogini/manifest.json"
   }
  ]
