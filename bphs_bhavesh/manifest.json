@@ -1,40 +1,9 @@
 {
  "id": "bphs_bhavesh",
  "title": "भावेश फल (भावेश × भाव) — श्लोक, अर्थ, व्याख्या",
- "ver": 1,
+ "ver": 2,
  "autolist": true,
  "schema": "phal[<भावेश-भाव>-<स्थित-भाव>] = {s(श्लोक), a, v, src}",
  "note": "१४४ मध्ये १४२ मात्र · सबै भाग Vault ले ताला लगाएको .bin (नाम: <फायल>.json.bin)",
- "parts": [
-  {
-   "file": "b01.json.bin",
-   "from": "1-1",
-   "to": "3-2"
-  },
-  {
-   "file": "b02.json.bin",
-   "from": "3-3",
-   "to": "5-7"
-  },
-  {
-   "file": "b03.json.bin",
-   "from": "5-8",
-   "to": "8-1"
-  },
-  {
-   "file": "b04.json.bin",
-   "from": "8-2",
-   "to": "10-6"
-  },
-  {
-   "file": "b05.json.bin",
-   "from": "10-7",
-   "to": "12-11"
-  },
-  {
-   "file": "b06.json.bin",
-   "from": "12-12",
-   "to": "12-12"
-  }
- ]
+ "parts": []
 }

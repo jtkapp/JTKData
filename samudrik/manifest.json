@@ -1,22 +1,9 @@
 {
  "id": "samudrik",
  "title": "सामुद्रिक शास्त्र — अङ्ग-लक्षण र फल",
- "ver": 1,
+ "ver": 2,
  "autolist": true,
  "schema": "items[]={id,ang,vibhag,lakshana,phal,praman{granth,sanskaran,prishtha,slok}}; meta{vibhag[],ang[]}",
- "parts": [
-  {
-   "file": "meta.json.bin"
-  },
-  {
-   "file": "lakshana-01.json.bin"
-  },
-  {
-   "file": "lakshana-02.json.bin"
-  },
-  {
-   "file": "lakshana-03.json.bin"
-  }
- ],
+ "parts": [],
  "note": "सबै भाग Vault ले ताला लगाएको .bin (नाम: <फायल>.json.bin)"
 }

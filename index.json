@@ -1,5 +1,78 @@
 {
  "version": 1,
  "note": "एपले यही फायल तानेर प्याकको ver तुलना गर्छ; Action ले आफैँ भर्छ।",
- "packs": []
+ "packs": [
+  {
+   "id": "bphs",
+   "title": "बृहत् पाराशर होरा शास्त्र — श्लोक, अर्थ, व्याख्या",
+   "ver": 2,
+   "files": 0,
+   "bytes": 0,
+   "manifest": "bphs/manifest.json"
+  },
+  {
+   "id": "bphs_bhavesh",
+   "title": "भावेश फल (भावेश × भाव) — श्लोक, अर्थ, व्याख्या",
+   "ver": 2,
+   "files": 0,
+   "bytes": 0,
+   "manifest": "bphs_bhavesh/manifest.json"
+  },
+  {
+   "id": "bphs_rules",
+   "title": "BPHS — कुण्डलीसँग मिलाउने गणना-नियम",
+   "ver": 2,
+   "files": 0,
+   "bytes": 0,
+   "manifest": "bphs_rules/manifest.json"
+  },
+  {
+   "id": "ephe",
+   "title": "Swiss Ephemeris (DE441, १८००–३६००)",
+   "ver": 1,
+   "files": 6,
+   "bytes": 5376931,
+   "manifest": "ephe/manifest.json"
+  },
+  {
+   "id": "phala",
+   "title": "फलादेश (ताला लगाएको .bin) — एपको APK को प्रतिलाई कुञ्जी-अनुसार बदल्छ",
+   "ver": 1,
+   "files": 0,
+   "bytes": 0,
+   "manifest": "phala/manifest.json"
+  },
+  {
+   "id": "phaladipika",
+   "title": "फलदीपिका — दशाफल, गोचरफल, योग",
+   "ver": 2,
+   "files": 0,
+   "bytes": 0,
+   "manifest": "phaladipika/manifest.json"
+  },
+  {
+   "id": "samudrik",
+   "title": "सामुद्रिक शास्त्र — अङ्ग-लक्षण र फल",
+   "ver": 2,
+   "files": 0,
+   "bytes": 0,
+   "manifest": "samudrik/manifest.json"
+  },
+  {
+   "id": "swapna",
+   "title": "स्वप्न फल — स्वप्नकमलाकर र पारम्परिक",
+   "ver": 2,
+   "files": 0,
+   "bytes": 0,
+   "manifest": "swapna/manifest.json"
+  },
+  {
+   "id": "yogini",
+   "title": "योगिनी दशा र अन्तर्दशा फल",
+   "ver": 2,
+   "files": 0,
+   "bytes": 0,
+   "manifest": "yogini/manifest.json"
+  }
+ ]
 }
