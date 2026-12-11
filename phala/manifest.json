@@ -1,8 +1,309 @@
 {
  "id": "phala",
  "title": "फलादेश (ताला लगाएको .bin) — एपको APK को प्रतिलाई कुञ्जी-अनुसार बदल्छ",
- "ver": 1,
+ "ver": 2,
  "autolist": true,
  "note": "यहाँ केवल Vault ले बनाएको .bin राख्ने (phala/graha_bhava.json.bin, phala/text/*.json.bin …)। सादा .json नराख्ने — एपले मान्दैन र सार्वजनिक हुन्छ।",
- "parts": []
+ "parts": [
+  {
+   "file": "chandra_phala.json.bin",
+   "bytes": 778,
+   "sha1": "0b90d43fa930739c4604e8d36d2404f8b1869b4f"
+  },
+  {
+   "file": "dasha_upaya.json.bin",
+   "bytes": 620,
+   "sha1": "f1e1a38dcb5ebe1640f6f2688f3192aa2f955241"
+  },
+  {
+   "file": "dasha_vimshottari.json.bin",
+   "bytes": 4350,
+   "sha1": "3274abe3bc44b2ac0cfab56e15d883684b4edfea"
+  },
+  {
+   "file": "dasha_yogini.json.bin",
+   "bytes": 3022,
+   "sha1": "e36f2c4ae55cc7bd6f02a4cd75a342f951044077"
+  },
+  {
+   "file": "drishti_bhava.json.bin",
+   "bytes": 1240,
+   "sha1": "53bca3220e6c55a758326dc059cf63c91da9e183"
+  },
+  {
+   "file": "drishti_bhava_karaka.json.bin",
+   "bytes": 261,
+   "sha1": "9299674aee70c207a4c6639522379e9e1b86a7b0"
+  },
+  {
+   "file": "drishti_graha.json.bin",
+   "bytes": 4239,
+   "sha1": "bd8ef8c3a32f9eca7408a5266570ad4033728f5a"
+  },
+  {
+   "file": "drishti_graha_bhava.json.bin",
+   "bytes": 6955,
+   "sha1": "ab38a82ce10d63d5e53ceb8193e036168976514b"
+  },
+  {
+   "file": "drishti_receive.json.bin",
+   "bytes": 743,
+   "sha1": "c692fb7a177f9d54b2ba3a7103b39d7f3c07686b"
+  },
+  {
+   "file": "graha_bhava.json.bin",
+   "bytes": 13679,
+   "sha1": "1f7e28471643a79df155e96edf172ea29c24b74c"
+  },
+  {
+   "file": "kp_advice.json.bin",
+   "bytes": 1961,
+   "sha1": "a1886a3ec88d53e2f6c244627986083f241960f0"
+  },
+  {
+   "file": "kp_csl_mean.json.bin",
+   "bytes": 4867,
+   "sha1": "6e673dab4508592888b2c951c67e96c8c650d5a3"
+  },
+  {
+   "file": "kp_phala_tables.json.bin",
+   "bytes": 3795,
+   "sha1": "b31afa171e0b4d081a5157ce5e8a11eaf8c06cc7"
+  },
+  {
+   "file": "kp_planet_house.json.bin",
+   "bytes": 5266,
+   "sha1": "0e97030827a9c4c598914175632ffe1905d21e0f"
+  },
+  {
+   "file": "kp_topics_core.json.bin",
+   "bytes": 6651,
+   "sha1": "7e276d846589a3865c42d3c00df6be1f5445e1a6"
+  },
+  {
+   "file": "kp_topics_extra.json.bin",
+   "bytes": 3970,
+   "sha1": "b468fde0398d9877d104c79ecd329c1d6e936287"
+  },
+  {
+   "file": "numerology_compat.json.bin",
+   "bytes": 358,
+   "sha1": "5c7d63df71a3b255fe6099ae5c450f4c46f896c3"
+  },
+  {
+   "file": "numerology_compound.json.bin",
+   "bytes": 4633,
+   "sha1": "1636b22a5714cfc2f4659470f56c1fd9e137ebfb"
+  },
+  {
+   "file": "numerology_daily_forecast.json.bin",
+   "bytes": 419,
+   "sha1": "cf7d32bbbaee5ae13b815153c3b4983d0339c194"
+  },
+  {
+   "file": "numerology_health.json.bin",
+   "bytes": 2516,
+   "sha1": "0c27602dbff197532dfd69848f36b8de79957683"
+  },
+  {
+   "file": "numerology_interpretations.json.bin",
+   "bytes": 2045,
+   "sha1": "45a828c5f638e5a082419c5c5ca7ec819ac18262"
+  },
+  {
+   "file": "numerology_karmic_debt.json.bin",
+   "bytes": 1130,
+   "sha1": "f07b917d2567d86ab3eaf4fa8c750b5a8cc03e5c"
+  },
+  {
+   "file": "numerology_karmic_lessons.json.bin",
+   "bytes": 524,
+   "sha1": "6a7f30712fa4d0b07f411fbf3fe4c78fea2c04ab"
+  },
+  {
+   "file": "numerology_kua.json.bin",
+   "bytes": 2002,
+   "sha1": "75f4cac4cfaba7726de9ca2054a52e92bd641576"
+  },
+  {
+   "file": "numerology_mv_good.json.bin",
+   "bytes": 175,
+   "sha1": "cd39d9a4a0246b3bf041060b91566f53f2c863c3"
+  },
+  {
+   "file": "numerology_mv_good_total_sum.json.bin",
+   "bytes": 184,
+   "sha1": "0bcead27f878c16f1c7ec1db6db599c0505eca9f"
+  },
+  {
+   "file": "numerology_mv_prediction_data.json.bin",
+   "bytes": 1697,
+   "sha1": "ab8de675c018735ea30170dd1ed119e9ff88d0ec"
+  },
+  {
+   "file": "numerology_mv_predictions.json.bin",
+   "bytes": 6393,
+   "sha1": "8e9e757529595d6c0e9ae9609411bbea9538372e"
+  },
+  {
+   "file": "numerology_mv_repetition.json.bin",
+   "bytes": 1461,
+   "sha1": "c39d3a15943b0fed151bd03262473ed4e793d03c"
+  },
+  {
+   "file": "numerology_mv_seventh_digit.json.bin",
+   "bytes": 1359,
+   "sha1": "70b68dbb3be6b3c2523f90ba85fc18b41ee0c459"
+  },
+  {
+   "file": "numerology_mv_specific_rules.json.bin",
+   "bytes": 422,
+   "sha1": "096b905ffc922eac42090536762bf607c4aa8a4e"
+  },
+  {
+   "file": "numerology_name_meanings.json.bin",
+   "bytes": 2773,
+   "sha1": "23204351d438d3aa5c5b31accff0c19d61e68e47"
+  },
+  {
+   "file": "numerology_name_suggest.json.bin",
+   "bytes": 237,
+   "sha1": "cd47f1dc9ec9416827df99f39b3fc15a685d4644"
+  },
+  {
+   "file": "numerology_number_info.json.bin",
+   "bytes": 2373,
+   "sha1": "7a7933a06580a4e4b7c889957a50b69d020848e0"
+  },
+  {
+   "file": "numerology_planetary_letters.json.bin",
+   "bytes": 843,
+   "sha1": "072bc4fac2b60482e7f519ad97bc8f97335674b3"
+  },
+  {
+   "file": "numerology_soul.json.bin",
+   "bytes": 3693,
+   "sha1": "d6bc6a63799c99a989948b928e496387b2f785cd"
+  },
+  {
+   "file": "numerology_vehicle_predictions.json.bin",
+   "bytes": 789,
+   "sha1": "2cea88d8a803878ac78d6faad0adae62e7b649f1"
+  },
+  {
+   "file": "numerology_yoga.json.bin",
+   "bytes": 1129,
+   "sha1": "afd232941391655b3bc029a054c63c3a311a8eec"
+  },
+  {
+   "file": "text/anandadi_yoga.json.bin",
+   "bytes": 724,
+   "sha1": "332bda79725becc12f5d70fc428966f3fd8a9110"
+  },
+  {
+   "file": "text/bhrigu_nadi_engine.json.bin",
+   "bytes": 476,
+   "sha1": "d3620a89056f2512723ca99c841e3ff1f795b66e"
+  },
+  {
+   "file": "text/drishti_phala.json.bin",
+   "bytes": 2758,
+   "sha1": "385443063fb2b5a6b75fc301509ac27d303260ce"
+  },
+  {
+   "file": "text/kp_phala_engine.json.bin",
+   "bytes": 2214,
+   "sha1": "d6cb97122d52bf31708307b9339d8795dfb18270"
+  },
+  {
+   "file": "text/kp_qna.json.bin",
+   "bytes": 3262,
+   "sha1": "aa42c97c3f1ef7c5ca3cfef3feb162a014ca14ab"
+  },
+  {
+   "file": "text/kundali_jaimini.json.bin",
+   "bytes": 1778,
+   "sha1": "cec01cad3d15424e69a478d0b0c42925e835fe6e"
+  },
+  {
+   "file": "text/kundali_kp_btr.json.bin",
+   "bytes": 2378,
+   "sha1": "5c751ffaa668bafdbfa838fd358fed845db08488"
+  },
+  {
+   "file": "text/kundali_kp_horary.json.bin",
+   "bytes": 2421,
+   "sha1": "a69975bcc3d20ff69a69daa807cea10d75d2fe72"
+  },
+  {
+   "file": "text/kundali_kp_phala.json.bin",
+   "bytes": 4355,
+   "sha1": "caa22bac4414acf4f239700d49ad2641c36f36c3"
+  },
+  {
+   "file": "text/kundali_shadbala.json.bin",
+   "bytes": 2056,
+   "sha1": "46a38d2bfb3977ffa4768edef7a8b4635907895d"
+  },
+  {
+   "file": "text/kundali_varshaphala.json.bin",
+   "bytes": 2087,
+   "sha1": "eb9d465aacac0a4aa71d5f9aa7a42e6848b16ad5"
+  },
+  {
+   "file": "text/lagna_patrika_text.json.bin",
+   "bytes": 838,
+   "sha1": "eeb6e9da89b7af985c45ea671613d07a8cb07833"
+  },
+  {
+   "file": "text/mangal_dosha_engine.json.bin",
+   "bytes": 977,
+   "sha1": "682a5fc46b9a642462bccebf00c460baa8757d89"
+  },
+  {
+   "file": "text/phala_engine.json.bin",
+   "bytes": 7175,
+   "sha1": "040c971b6aa884626d9f3dd32cac4be0e0beb839"
+  },
+  {
+   "file": "text/prashna_engine.json.bin",
+   "bytes": 1725,
+   "sha1": "38f01f2609f79ca242dd60d19ceceeb3799b6287"
+  },
+  {
+   "file": "text/prashna_extra.json.bin",
+   "bytes": 2326,
+   "sha1": "7979f2dab02f75fd632f77542596fb259a5074cc"
+  },
+  {
+   "file": "text/prashna_kshana.json.bin",
+   "bytes": 1731,
+   "sha1": "70d227cf4dec2a35c1e6e0a89aeef3855c88e399"
+  },
+  {
+   "file": "text/prashna_lost.json.bin",
+   "bytes": 1431,
+   "sha1": "6bb8448a48858d4804428f5bfefceefd27539014"
+  },
+  {
+   "file": "text/prashna_varga.json.bin",
+   "bytes": 619,
+   "sha1": "74f74b1ec3c775e0cf1ad6c3bb7a6af90091a7cf"
+  },
+  {
+   "file": "text/special_yoga.json.bin",
+   "bytes": 933,
+   "sha1": "06116816e585615e64a2441d00f9210249161a9b"
+  },
+  {
+   "file": "text/tajika_yoga.json.bin",
+   "bytes": 1586,
+   "sha1": "dc9a47fba975def0715837a556be028af7594c88"
+  },
+  {
+   "file": "text/yoga_phala.json.bin",
+   "bytes": 7213,
+   "sha1": "a888a67e6518309af6f9fc47861acdf7589322f5"
+  }
+ ]
 }
