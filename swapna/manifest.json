@@ -1,0 +1,34 @@
+{
+ "id": "swapna",
+ "title": "स्वप्न फल — स्वप्नकमलाकर र पारम्परिक",
+ "ver": 1,
+ "autolist": true,
+ "schema": "meta{vishaya[],vastu[]}; shastra=नियम/विषयगत श्लोक(vishaya,artha,mula,khanda,slok); phal=सपना-फल(sapana,phal,artha,vastu[],mula,khanda,slok,granth); paramparik=(sapana,phal,vastu[])",
+ "parts": [
+  {
+   "file": "meta.json.bin"
+  },
+  {
+   "file": "shastra-01.json.bin"
+  },
+  {
+   "file": "shastra-02.json.bin"
+  },
+  {
+   "file": "phal-01.json.bin"
+  },
+  {
+   "file": "phal-02.json.bin"
+  },
+  {
+   "file": "phal-03.json.bin"
+  },
+  {
+   "file": "phal-04.json.bin"
+  },
+  {
+   "file": "paramparik-01.json.bin"
+  }
+ ],
+ "note": "सबै भाग Vault ले ताला लगाएको .bin (नाम: <फायल>.json.bin)"
+}

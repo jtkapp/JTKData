@@ -1,0 +1,75 @@
+{
+ "id": "bphs_rules",
+ "title": "BPHS — कुण्डलीसँग मिलाउने गणना-नियम",
+ "ver": 1,
+ "autolist": true,
+ "schema": "rules[<अध्याय>-<श्लोक>(a|b)] = {s: सर्त-रूख(and/or/t/ko…), kism: शुभ|अशुभ|भङ्ग|लक्षण|विधि, adh, slok, ad?, vy?}",
+ "note": "बटनको कोड-शब्दावली: t=प्रकार, ko=कारक (su mo ma me ju ve sa ra ke, l1..l12=भावेश, saumya/papa) · सबै भाग Vault ले ताला लगाएको .bin (नाम: <फायल>.json.bin)",
+ "parts": [
+  {
+   "file": "r01.json.bin",
+   "adhyaya_from": 1,
+   "adhyaya_to": 16
+  },
+  {
+   "file": "r02.json.bin",
+   "adhyaya_from": 16,
+   "adhyaya_to": 25
+  },
+  {
+   "file": "r03.json.bin",
+   "adhyaya_from": 25,
+   "adhyaya_to": 33
+  },
+  {
+   "file": "r04.json.bin",
+   "adhyaya_from": 33,
+   "adhyaya_to": 35
+  },
+  {
+   "file": "r05.json.bin",
+   "adhyaya_from": 35,
+   "adhyaya_to": 41
+  },
+  {
+   "file": "r06.json.bin",
+   "adhyaya_from": 41,
+   "adhyaya_to": 47
+  },
+  {
+   "file": "r07.json.bin",
+   "adhyaya_from": 47,
+   "adhyaya_to": 53
+  },
+  {
+   "file": "r08.json.bin",
+   "adhyaya_from": 53,
+   "adhyaya_to": 55
+  },
+  {
+   "file": "r09.json.bin",
+   "adhyaya_from": 55,
+   "adhyaya_to": 57
+  },
+  {
+   "file": "r10.json.bin",
+   "adhyaya_from": 57,
+   "adhyaya_to": 59
+  },
+  {
+   "file": "r11.json.bin",
+   "adhyaya_from": 59,
+   "adhyaya_to": 70
+  },
+  {
+   "file": "r12.json.bin",
+   "adhyaya_from": 70,
+   "adhyaya_to": 83
+  },
+  {
+   "file": "r13.json.bin",
+   "adhyaya_from": 83,
+   "adhyaya_to": 97
+  }
+ ]
+}

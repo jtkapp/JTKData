@@ -1,0 +1,16 @@
+{
+ "id": "yogini",
+ "title": "योगिनी दशा र अन्तर्दशा फल",
+ "ver": 1,
+ "autolist": true,
+ "schema": "dasha.items[8]={nam,kism,swami,varsha,chino,saakshi,artha,vyakhya,…}; antar: <दशा>-<अन्तर> कुञ्जी (१-१…८-८ मध्ये ६२)",
+ "parts": [
+  {
+   "file": "dasha.json.bin"
+  },
+  {
+   "file": "antar.json.bin"
+  }
+ ],
+ "note": "सबै भाग Vault ले ताला लगाएको .bin (नाम: <फायल>.json.bin)"
+}

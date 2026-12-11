@@ -1,0 +1,37 @@
+name: update-index
+# JTKData मा कुनै फायल push हुँदा manifest.json / index.json (bytes, sha1, ver) आफैँ मिलाउँछ।
+# बिग्रेको (अवैध) JSON भए यो काम फेल हुन्छ — Actions ट्याबमा रातो ✗ देखिन्छ।
+on:
+  push:
+    branches: [main]
+    paths-ignore:
+      - "index.json"
+      - "**/manifest.json"
+      - "README.md"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: update-index
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: manifest / index अपडेट
+        run: python3 tools/update_index.py .
+      - name: परिवर्तन भए commit
+        run: |
+          if [ -n "$(git status --porcelain)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add -A
+            git commit -m "auto: manifest/index अपडेट"
+            git push
+          else
+            echo "कुनै परिवर्तन छैन"
+          fi

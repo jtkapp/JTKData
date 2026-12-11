@@ -1,0 +1,19 @@
+{
+ "id": "phaladipika",
+ "title": "फलदीपिका — दशाफल, गोचरफल, योग",
+ "ver": 1,
+ "autolist": true,
+ "granth": "फलदीपिका (मन्त्रेश्वर)",
+ "parts": [
+  {
+   "file": "dasha.json.bin"
+  },
+  {
+   "file": "gochar.json.bin"
+  },
+  {
+   "file": "yoga.json.bin"
+  }
+ ],
+ "note": "सबै भाग Vault ले ताला लगाएको .bin (नाम: <फायल>.json.bin)"
+}

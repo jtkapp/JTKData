@@ -1,0 +1,1440 @@
+{
+ "id": "bphs",
+ "title": "बृहत् पाराशर होरा शास्त्र — श्लोक, अर्थ, व्याख्या",
+ "ver": 1,
+ "autolist": true,
+ "granth": "बृहत् पाराशर होरा शास्त्र",
+ "schema": "sloka[<अध्याय>-<श्लोक>] = {mula, a(अर्थ), v(व्याख्या), kh(सर्त-टिप्पणी, ऐच्छिक), srot}",
+ "note": "अध्याय ३३ स्रोतमा थिएन · सबै भाग Vault ले ताला लगाएको .bin (नाम: <फायल>.json.bin)",
+ "adhyaya": [
+  {
+   "n": 1,
+   "nam": "सृष्टिक्रमकथनाध्यायः",
+   "slokas": 24,
+   "files": [
+    "a001-1.json.bin"
+   ]
+  },
+  {
+   "n": 2,
+   "nam": "अथावतारकथनाध्यायः",
+   "slokas": 13,
+   "files": [
+    "a002-1.json.bin"
+   ]
+  },
+  {
+   "n": 3,
+   "nam": "ग्रहगुणस्वरूपाध्यायः",
+   "slokas": 75,
+   "files": [
+    "a003-1.json.bin",
+    "a003-2.json.bin"
+   ]
+  },
+  {
+   "n": 4,
+   "nam": "राशिस्वरूपाध्यायः",
+   "slokas": 35,
+   "files": [
+    "a004-1.json.bin",
+    "a004-2.json.bin"
+   ]
+  },
+  {
+   "n": 5,
+   "nam": "विशेषलग्नाध्यायः",
+   "slokas": 24,
+   "files": [
+    "a005-1.json.bin"
+   ]
+  },
+  {
+   "n": 6,
+   "nam": "षोडशवर्गाध्यायः",
+   "slokas": 53,
+   "files": [
+    "a006-1.json.bin",
+    "a006-2.json.bin"
+   ]
+  },
+  {
+   "n": 7,
+   "nam": "वर्गविवेकाध्यायः",
+   "slokas": 43,
+   "files": [
+    "a007-1.json.bin"
+   ]
+  },
+  {
+   "n": 8,
+   "nam": "राशिदृष्टिकथनाध्यायः",
+   "slokas": 9,
+   "files": [
+    "a008-1.json.bin"
+   ]
+  },
+  {
+   "n": 9,
+   "nam": "अथारिष्टाध्यायः",
+   "slokas": 50,
+   "files": [
+    "a009-1.json.bin",
+    "a009-2.json.bin"
+   ]
+  },
+  {
+   "n": 10,
+   "nam": "अथाऽरिष्टभङ्गाध्यायः",
+   "slokas": 9,
+   "files": [
+    "a010-1.json.bin"
+   ]
+  },
+  {
+   "n": 11,
+   "nam": "भावविवेकाध्यायः",
+   "slokas": 16,
+   "files": [
+    "a011-1.json.bin"
+   ]
+  },
+  {
+   "n": 12,
+   "nam": "तनुभावफलाध्यायः",
+   "slokas": 19,
+   "files": [
+    "a012-1.json.bin"
+   ]
+  },
+  {
+   "n": 13,
+   "nam": "धनभावफलाध्यायः",
+   "slokas": 18,
+   "files": [
+    "a013-1.json.bin"
+   ]
+  },
+  {
+   "n": 14,
+   "nam": "सहजभावफलाध्यायः",
+   "slokas": 20,
+   "files": [
+    "a014-1.json.bin"
+   ]
+  },
+  {
+   "n": 15,
+   "nam": "सुखभावफलाध्यायः",
+   "slokas": 14,
+   "files": [
+    "a015-1.json.bin"
+   ]
+  },
+  {
+   "n": 16,
+   "nam": "पञ्चमभावफलाध्यायः",
+   "slokas": 33,
+   "files": [
+    "a016-1.json.bin",
+    "a016-2.json.bin"
+   ]
+  },
+  {
+   "n": 17,
+   "nam": "षष्ठभावफलाध्यायः",
+   "slokas": 33,
+   "files": [
+    "a017-1.json.bin",
+    "a017-2.json.bin"
+   ]
+  },
+  {
+   "n": 18,
+   "nam": "जायाभावफलाध्यायः",
+   "slokas": 48,
+   "files": [
+    "a018-1.json.bin",
+    "a018-2.json.bin"
+   ]
+  },
+  {
+   "n": 19,
+   "nam": "आयुर्भावफलाध्यायः",
+   "slokas": 16,
+   "files": [
+    "a019-1.json.bin"
+   ]
+  },
+  {
+   "n": 20,
+   "nam": "भाग्यभावफलाध्यायः",
+   "slokas": 32,
+   "files": [
+    "a020-1.json.bin",
+    "a020-2.json.bin"
+   ]
+  },
+  {
+   "n": 21,
+   "nam": "कर्मभावफलाध्यायः",
+   "slokas": 23,
+   "files": [
+    "a021-1.json.bin"
+   ]
+  },
+  {
+   "n": 22,
+   "nam": "लाभभावफलाध्यायः",
+   "slokas": 11,
+   "files": [
+    "a022-1.json.bin"
+   ]
+  },
+  {
+   "n": 23,
+   "nam": "व्ययभावफलाध्यायः",
+   "slokas": 16,
+   "files": [
+    "a023-1.json.bin"
+   ]
+  },
+  {
+   "n": 24,
+   "nam": "भावेशफलाध्यायः",
+   "slokas": 155,
+   "files": [
+    "a024-1.json.bin",
+    "a024-2.json.bin",
+    "a024-3.json.bin"
+   ]
+  },
+  {
+   "n": 25,
+   "nam": "अथाऽप्रकाशग्रहफलाध्यायः",
+   "slokas": 87,
+   "files": [
+    "a025-1.json.bin",
+    "a025-2.json.bin",
+    "a025-3.json.bin"
+   ]
+  },
+  {
+   "n": 26,
+   "nam": "अथे ग्रहस्फुटदृष्टिकथनाध्ययाः",
+   "slokas": 13,
+   "files": [
+    "a026-1.json.bin"
+   ]
+  },
+  {
+   "n": 27,
+   "nam": "स्पष्टबलाध्यायः",
+   "slokas": 40,
+   "files": [
+    "a027-1.json.bin",
+    "a027-2.json.bin"
+   ]
+  },
+  {
+   "n": 28,
+   "nam": "अथेष्टकष्टाध्यायः",
+   "slokas": 20,
+   "files": [
+    "a028-1.json.bin"
+   ]
+  },
+  {
+   "n": 29,
+   "nam": "पदाध्यायः",
+   "slokas": 37,
+   "files": [
+    "a029-1.json.bin",
+    "a029-2.json.bin"
+   ]
+  },
+  {
+   "n": 30,
+   "nam": "अथोपपदाध्यायः",
+   "slokas": 43,
+   "files": [
+    "a030-1.json.bin",
+    "a030-2.json.bin"
+   ]
+  },
+  {
+   "n": 31,
+   "nam": "अथाऽर्गलाध्यायः",
+   "slokas": 25,
+   "files": [
+    "a031-1.json.bin"
+   ]
+  },
+  {
+   "n": 32,
+   "nam": "कारकाध्यायः",
+   "slokas": 37,
+   "files": [
+    "a032-1.json.bin"
+   ]
+  },
+  {
+   "n": 34,
+   "nam": "योगकारकाध्यायः",
+   "slokas": 51,
+   "files": [
+    "a034-1.json.bin",
+    "a034-2.json.bin",
+    "a034-3.json.bin"
+   ]
+  },
+  {
+   "n": 35,
+   "nam": "नाभसयोगाध्यायः",
+   "slokas": 50,
+   "files": [
+    "a035-1.json.bin",
+    "a035-2.json.bin",
+    "a035-3.json.bin"
+   ]
+  },
+  {
+   "n": 36,
+   "nam": "विविधयोगाध्यायः",
+   "slokas": 42,
+   "files": [
+    "a036-1.json.bin",
+    "a036-2.json.bin"
+   ]
+  },
+  {
+   "n": 37,
+   "nam": "चन्द्रयोगाध्यायः",
+   "slokas": 15,
+   "files": [
+    "a037-1.json.bin"
+   ]
+  },
+  {
+   "n": 38,
+   "nam": "रवियोगाध्यायः",
+   "slokas": 5,
+   "files": [
+    "a038-1.json.bin"
+   ]
+  },
+  {
+   "n": 39,
+   "nam": "राजयोगाध्यायः",
+   "slokas": 48,
+   "files": [
+    "a039-1.json.bin",
+    "a039-2.json.bin"
+   ]
+  },
+  {
+   "n": 40,
+   "nam": "राजसम्बन्धयोगाध्यायः",
+   "slokas": 15,
+   "files": [
+    "a040-1.json.bin"
+   ]
+  },
+  {
+   "n": 41,
+   "nam": "विशेषधनयोगाऽध्यायः",
+   "slokas": 34,
+   "files": [
+    "a041-1.json.bin",
+    "a041-2.json.bin"
+   ]
+  },
+  {
+   "n": 42,
+   "nam": "दारिद्र्ययोगाध्यायः",
+   "slokas": 20,
+   "files": [
+    "a042-1.json.bin"
+   ]
+  },
+  {
+   "n": 43,
+   "nam": "अथायुर्दायाध्यायः",
+   "slokas": 78,
+   "files": [
+    "a043-1.json.bin",
+    "a043-2.json.bin"
+   ]
+  },
+  {
+   "n": 44,
+   "nam": "मारकभेदाध्यायः",
+   "slokas": 46,
+   "files": [
+    "a044-1.json.bin",
+    "a044-2.json.bin"
+   ]
+  },
+  {
+   "n": 45,
+   "nam": "ग्रहावस्थाध्यायः",
+   "slokas": 155,
+   "files": [
+    "a045-1.json.bin",
+    "a045-2.json.bin",
+    "a045-3.json.bin",
+    "a045-4.json.bin",
+    "a045-5.json.bin",
+    "a045-6.json.bin"
+   ]
+  },
+  {
+   "n": 46,
+   "nam": "दशाध्याय",
+   "slokas": 210,
+   "files": [
+    "a046-1.json.bin",
+    "a046-2.json.bin",
+    "a046-3.json.bin",
+    "a046-4.json.bin"
+   ]
+  },
+  {
+   "n": 47,
+   "nam": "दशाफलाद्यायः",
+   "slokas": 91,
+   "files": [
+    "a047-1.json.bin",
+    "a047-2.json.bin"
+   ]
+  },
+  {
+   "n": 48,
+   "nam": "विशेषनक्षत्रदशाफलाध्यायः",
+   "slokas": 26,
+   "files": [
+    "a048-1.json.bin"
+   ]
+  },
+  {
+   "n": 49,
+   "nam": "कालचक्रदशाफलाध्यायः",
+   "slokas": 37,
+   "files": [
+    "a049-1.json.bin"
+   ]
+  },
+  {
+   "n": 50,
+   "nam": "चरादिदशाफलाध्यायः",
+   "slokas": 97,
+   "files": [
+    "a050-1.json.bin",
+    "a050-2.json.bin"
+   ]
+  },
+  {
+   "n": 51,
+   "nam": "अथाऽन्तर्दशाध्यायः",
+   "slokas": 16,
+   "files": [
+    "a051-1.json.bin"
+   ]
+  },
+  {
+   "n": 52,
+   "nam": "विंशोत्तरीमतेन सूर्यदशान्तर्दशाफलाध्यायः",
+   "slokas": 73,
+   "files": [
+    "a052-1.json.bin",
+    "a052-2.json.bin"
+   ]
+  },
+  {
+   "n": 53,
+   "nam": "चन्द्रान्तर्दशाफलाध्यायः",
+   "slokas": 70,
+   "files": [
+    "a053-1.json.bin",
+    "a053-2.json.bin"
+   ]
+  },
+  {
+   "n": 54,
+   "nam": "कुजदशान्तर्दशाफलाध्यायः",
+   "slokas": 76,
+   "files": [
+    "a054-1.json.bin",
+    "a054-2.json.bin"
+   ]
+  },
+  {
+   "n": 55,
+   "nam": "रह्वन्तर्दशाफलाध्यायः",
+   "slokas": 83,
+   "files": [
+    "a055-1.json.bin",
+    "a055-2.json.bin"
+   ]
+  },
+  {
+   "n": 56,
+   "nam": "जीवान्तर्दशाफलाध्यायः",
+   "slokas": 80,
+   "files": [
+    "a056-1.json.bin",
+    "a056-2.json.bin",
+    "a056-3.json.bin"
+   ]
+  },
+  {
+   "n": 57,
+   "nam": "शन्यन्तर्दशाफलाध्यायः",
+   "slokas": 82,
+   "files": [
+    "a057-1.json.bin",
+    "a057-2.json.bin",
+    "a057-3.json.bin"
+   ]
+  },
+  {
+   "n": 58,
+   "nam": "बुधान्तर्दशाफलाध्यायः",
+   "slokas": 72,
+   "files": [
+    "a058-1.json.bin",
+    "a058-2.json.bin"
+   ]
+  },
+  {
+   "n": 59,
+   "nam": "केत्वन्तर्दशाफलाध्यायः",
+   "slokas": 79,
+   "files": [
+    "a059-1.json.bin",
+    "a059-2.json.bin"
+   ]
+  },
+  {
+   "n": 60,
+   "nam": "शुक्रान्तर्दशाफलाध्यायः",
+   "slokas": 69,
+   "files": [
+    "a060-1.json.bin",
+    "a060-2.json.bin"
+   ]
+  },
+  {
+   "n": 61,
+   "nam": "प्रत्यन्तर्दशाफलाध्यायः",
+   "slokas": 82,
+   "files": [
+    "a061-1.json.bin",
+    "a061-2.json.bin"
+   ]
+  },
+  {
+   "n": 62,
+   "nam": "सूक्ष्मान्तर्दशाध्यायः",
+   "slokas": 82,
+   "files": [
+    "a062-1.json.bin",
+    "a062-2.json.bin"
+   ]
+  },
+  {
+   "n": 63,
+   "nam": "प्राणदशाफलाध्यायः",
+   "slokas": 83,
+   "files": [
+    "a063-1.json.bin",
+    "a063-2.json.bin"
+   ]
+  },
+  {
+   "n": 64,
+   "nam": "कालचक्रान्तर्दशाफलाध्यायः",
+   "slokas": 58,
+   "files": [
+    "a064-1.json.bin"
+   ]
+  },
+  {
+   "n": 65,
+   "nam": "कालचक्रनवांशदशाफलाध्यायः",
+   "slokas": 32,
+   "files": [
+    "a065-1.json.bin"
+   ]
+  },
+  {
+   "n": 66,
+   "nam": "अथाष्टकवर्गाध्यायः",
+   "slokas": 72,
+   "files": [
+    "a066-1.json.bin",
+    "a066-2.json.bin"
+   ]
+  },
+  {
+   "n": 67,
+   "nam": "त्रिकोणशोधनाध्यायः",
+   "slokas": 5,
+   "files": [
+    "a067-1.json.bin"
+   ]
+  },
+  {
+   "n": 68,
+   "nam": "अथैकाधिपत्यशोधनाध्यायः",
+   "slokas": 6,
+   "files": [
+    "a068-1.json.bin"
+   ]
+  },
+  {
+   "n": 69,
+   "nam": "पिण्डसाधनाध्यायः",
+   "slokas": 4,
+   "files": [
+    "a069-1.json.bin"
+   ]
+  },
+  {
+   "n": 70,
+   "nam": "अथाऽष्टकवर्गफलाध्यायः",
+   "slokas": 44,
+   "files": [
+    "a070-1.json.bin",
+    "a070-2.json.bin"
+   ]
+  },
+  {
+   "n": 71,
+   "nam": "अथाऽष्टवर्गायुर्दायाध्यायः",
+   "slokas": 4,
+   "files": [
+    "a071-1.json.bin"
+   ]
+  },
+  {
+   "n": 72,
+   "nam": "समुदायाष्टकवर्गाध्यायः",
+   "slokas": 31,
+   "files": [
+    "a072-1.json.bin"
+   ]
+  },
+  {
+   "n": 73,
+   "nam": "रश्मिफलाध्यायः",
+   "slokas": 24,
+   "files": [
+    "a073-1.json.bin"
+   ]
+  },
+  {
+   "n": 74,
+   "nam": "सुदर्शनचक्रफलाध्यायः",
+   "slokas": 28,
+   "files": [
+    "a074-1.json.bin"
+   ]
+  },
+  {
+   "n": 75,
+   "nam": "पंचमहापुरुषलक्षणाध्यायः",
+   "slokas": 22,
+   "files": [
+    "a075-1.json.bin"
+   ]
+  },
+  {
+   "n": 76,
+   "nam": "पंचमहाभूतफलाध्यायः",
+   "slokas": 22,
+   "files": [
+    "a076-1.json.bin"
+   ]
+  },
+  {
+   "n": 77,
+   "nam": "सत्त्वादिगुणफलाध्यायः",
+   "slokas": 23,
+   "files": [
+    "a077-1.json.bin"
+   ]
+  },
+  {
+   "n": 78,
+   "nam": "नष्टजातकाध्यायः",
+   "slokas": 16,
+   "files": [
+    "a078-1.json.bin"
+   ]
+  },
+  {
+   "n": 79,
+   "nam": "प्रव्रज्यायोगाध्यायः",
+   "slokas": 15,
+   "files": [
+    "a079-1.json.bin"
+   ]
+  },
+  {
+   "n": 80,
+   "nam": "स्त्रीजातकाध्यायः",
+   "slokas": 55,
+   "files": [
+    "a080-1.json.bin",
+    "a080-2.json.bin"
+   ]
+  },
+  {
+   "n": 81,
+   "nam": "अंगलक्षणफलाध्यायः",
+   "slokas": 85,
+   "files": [
+    "a081-1.json.bin",
+    "a081-2.json.bin"
+   ]
+  },
+  {
+   "n": 82,
+   "nam": "तिलादिलांछनफलाध्यायः",
+   "slokas": 15,
+   "files": [
+    "a082-1.json.bin"
+   ]
+  },
+  {
+   "n": 83,
+   "nam": "पूर्वजन्मशापद्योतनाध्यायः",
+   "slokas": 111,
+   "files": [
+    "a083-1.json.bin",
+    "a083-2.json.bin",
+    "a083-3.json.bin",
+    "a083-4.json.bin"
+   ]
+  },
+  {
+   "n": 84,
+   "nam": "ग्रहशान्त्यध्यायः",
+   "slokas": 27,
+   "files": [
+    "a084-1.json.bin"
+   ]
+  },
+  {
+   "n": 85,
+   "nam": "अथऽशुभजन्मकथनाध्यायः",
+   "slokas": 4,
+   "files": [
+    "a085-1.json.bin"
+   ]
+  },
+  {
+   "n": 86,
+   "nam": "दर्शजन्मशान्त्यध्यायः",
+   "slokas": 9,
+   "files": [
+    "a086-1.json.bin"
+   ]
+  },
+  {
+   "n": 87,
+   "nam": "कृष्णचतुर्दशीजन्म शान्त्यध्यायः",
+   "slokas": 13,
+   "files": [
+    "a087-1.json.bin"
+   ]
+  },
+  {
+   "n": 88,
+   "nam": "भर्दावमदुर्योगशान्त्यध्यायः",
+   "slokas": 5,
+   "files": [
+    "a088-1.json.bin"
+   ]
+  },
+  {
+   "n": 89,
+   "nam": "अथैक नक्षत्र जातशान्त्यध्यायः",
+   "slokas": 7,
+   "files": [
+    "a089-1.json.bin"
+   ]
+  },
+  {
+   "n": 90,
+   "nam": "संक्रान्तिजन्मशान्त्यध्यायः",
+   "slokas": 18,
+   "files": [
+    "a090-1.json.bin"
+   ]
+  },
+  {
+   "n": 91,
+   "nam": "ग्रहणजातशान्त्यध्यायः",
+   "slokas": 14,
+   "files": [
+    "a091-1.json.bin"
+   ]
+  },
+  {
+   "n": 92,
+   "nam": "गण्डान्तजातशान्त्यध्यायः",
+   "slokas": 11,
+   "files": [
+    "a092-1.json.bin"
+   ]
+  },
+  {
+   "n": 93,
+   "nam": "अभुक्तमूलशान्त्यध्यायः",
+   "slokas": 20,
+   "files": [
+    "a093-1.json.bin"
+   ]
+  },
+  {
+   "n": 94,
+   "nam": "ज्येष्ठादि गण्डशान्त्यध्यायः",
+   "slokas": 13,
+   "files": [
+    "a094-1.json.bin"
+   ]
+  },
+  {
+   "n": 95,
+   "nam": "त्रीतरजन्मशान्त्यध्यायः",
+   "slokas": 9,
+   "files": [
+    "a095-1.json.bin"
+   ]
+  },
+  {
+   "n": 96,
+   "nam": "प्रसवविकारशान्त्यध्यायः",
+   "slokas": 10,
+   "files": [
+    "a096-1.json.bin"
+   ]
+  },
+  {
+   "n": 97,
+   "nam": "अथोपसंहाराध्यायः",
+   "slokas": 25,
+   "files": [
+    "a097-1.json.bin"
+   ]
+  }
+ ],
+ "parts": [
+  {
+   "file": "a001-1.json.bin",
+   "adhyaya": 1
+  },
+  {
+   "file": "a002-1.json.bin",
+   "adhyaya": 2
+  },
+  {
+   "file": "a003-1.json.bin",
+   "adhyaya": 3
+  },
+  {
+   "file": "a003-2.json.bin",
+   "adhyaya": 3
+  },
+  {
+   "file": "a004-1.json.bin",
+   "adhyaya": 4
+  },
+  {
+   "file": "a004-2.json.bin",
+   "adhyaya": 4
+  },
+  {
+   "file": "a005-1.json.bin",
+   "adhyaya": 5
+  },
+  {
+   "file": "a006-1.json.bin",
+   "adhyaya": 6
+  },
+  {
+   "file": "a006-2.json.bin",
+   "adhyaya": 6
+  },
+  {
+   "file": "a007-1.json.bin",
+   "adhyaya": 7
+  },
+  {
+   "file": "a008-1.json.bin",
+   "adhyaya": 8
+  },
+  {
+   "file": "a009-1.json.bin",
+   "adhyaya": 9
+  },
+  {
+   "file": "a009-2.json.bin",
+   "adhyaya": 9
+  },
+  {
+   "file": "a010-1.json.bin",
+   "adhyaya": 10
+  },
+  {
+   "file": "a011-1.json.bin",
+   "adhyaya": 11
+  },
+  {
+   "file": "a012-1.json.bin",
+   "adhyaya": 12
+  },
+  {
+   "file": "a013-1.json.bin",
+   "adhyaya": 13
+  },
+  {
+   "file": "a014-1.json.bin",
+   "adhyaya": 14
+  },
+  {
+   "file": "a015-1.json.bin",
+   "adhyaya": 15
+  },
+  {
+   "file": "a016-1.json.bin",
+   "adhyaya": 16
+  },
+  {
+   "file": "a016-2.json.bin",
+   "adhyaya": 16
+  },
+  {
+   "file": "a017-1.json.bin",
+   "adhyaya": 17
+  },
+  {
+   "file": "a017-2.json.bin",
+   "adhyaya": 17
+  },
+  {
+   "file": "a018-1.json.bin",
+   "adhyaya": 18
+  },
+  {
+   "file": "a018-2.json.bin",
+   "adhyaya": 18
+  },
+  {
+   "file": "a019-1.json.bin",
+   "adhyaya": 19
+  },
+  {
+   "file": "a020-1.json.bin",
+   "adhyaya": 20
+  },
+  {
+   "file": "a020-2.json.bin",
+   "adhyaya": 20
+  },
+  {
+   "file": "a021-1.json.bin",
+   "adhyaya": 21
+  },
+  {
+   "file": "a022-1.json.bin",
+   "adhyaya": 22
+  },
+  {
+   "file": "a023-1.json.bin",
+   "adhyaya": 23
+  },
+  {
+   "file": "a024-1.json.bin",
+   "adhyaya": 24
+  },
+  {
+   "file": "a024-2.json.bin",
+   "adhyaya": 24
+  },
+  {
+   "file": "a024-3.json.bin",
+   "adhyaya": 24
+  },
+  {
+   "file": "a025-1.json.bin",
+   "adhyaya": 25
+  },
+  {
+   "file": "a025-2.json.bin",
+   "adhyaya": 25
+  },
+  {
+   "file": "a025-3.json.bin",
+   "adhyaya": 25
+  },
+  {
+   "file": "a026-1.json.bin",
+   "adhyaya": 26
+  },
+  {
+   "file": "a027-1.json.bin",
+   "adhyaya": 27
+  },
+  {
+   "file": "a027-2.json.bin",
+   "adhyaya": 27
+  },
+  {
+   "file": "a028-1.json.bin",
+   "adhyaya": 28
+  },
+  {
+   "file": "a029-1.json.bin",
+   "adhyaya": 29
+  },
+  {
+   "file": "a029-2.json.bin",
+   "adhyaya": 29
+  },
+  {
+   "file": "a030-1.json.bin",
+   "adhyaya": 30
+  },
+  {
+   "file": "a030-2.json.bin",
+   "adhyaya": 30
+  },
+  {
+   "file": "a031-1.json.bin",
+   "adhyaya": 31
+  },
+  {
+   "file": "a032-1.json.bin",
+   "adhyaya": 32
+  },
+  {
+   "file": "a034-1.json.bin",
+   "adhyaya": 34
+  },
+  {
+   "file": "a034-2.json.bin",
+   "adhyaya": 34
+  },
+  {
+   "file": "a034-3.json.bin",
+   "adhyaya": 34
+  },
+  {
+   "file": "a035-1.json.bin",
+   "adhyaya": 35
+  },
+  {
+   "file": "a035-2.json.bin",
+   "adhyaya": 35
+  },
+  {
+   "file": "a035-3.json.bin",
+   "adhyaya": 35
+  },
+  {
+   "file": "a036-1.json.bin",
+   "adhyaya": 36
+  },
+  {
+   "file": "a036-2.json.bin",
+   "adhyaya": 36
+  },
+  {
+   "file": "a037-1.json.bin",
+   "adhyaya": 37
+  },
+  {
+   "file": "a038-1.json.bin",
+   "adhyaya": 38
+  },
+  {
+   "file": "a039-1.json.bin",
+   "adhyaya": 39
+  },
+  {
+   "file": "a039-2.json.bin",
+   "adhyaya": 39
+  },
+  {
+   "file": "a040-1.json.bin",
+   "adhyaya": 40
+  },
+  {
+   "file": "a041-1.json.bin",
+   "adhyaya": 41
+  },
+  {
+   "file": "a041-2.json.bin",
+   "adhyaya": 41
+  },
+  {
+   "file": "a042-1.json.bin",
+   "adhyaya": 42
+  },
+  {
+   "file": "a043-1.json.bin",
+   "adhyaya": 43
+  },
+  {
+   "file": "a043-2.json.bin",
+   "adhyaya": 43
+  },
+  {
+   "file": "a044-1.json.bin",
+   "adhyaya": 44
+  },
+  {
+   "file": "a044-2.json.bin",
+   "adhyaya": 44
+  },
+  {
+   "file": "a045-1.json.bin",
+   "adhyaya": 45
+  },
+  {
+   "file": "a045-2.json.bin",
+   "adhyaya": 45
+  },
+  {
+   "file": "a045-3.json.bin",
+   "adhyaya": 45
+  },
+  {
+   "file": "a045-4.json.bin",
+   "adhyaya": 45
+  },
+  {
+   "file": "a045-5.json.bin",
+   "adhyaya": 45
+  },
+  {
+   "file": "a045-6.json.bin",
+   "adhyaya": 45
+  },
+  {
+   "file": "a046-1.json.bin",
+   "adhyaya": 46
+  },
+  {
+   "file": "a046-2.json.bin",
+   "adhyaya": 46
+  },
+  {
+   "file": "a046-3.json.bin",
+   "adhyaya": 46
+  },
+  {
+   "file": "a046-4.json.bin",
+   "adhyaya": 46
+  },
+  {
+   "file": "a047-1.json.bin",
+   "adhyaya": 47
+  },
+  {
+   "file": "a047-2.json.bin",
+   "adhyaya": 47
+  },
+  {
+   "file": "a048-1.json.bin",
+   "adhyaya": 48
+  },
+  {
+   "file": "a049-1.json.bin",
+   "adhyaya": 49
+  },
+  {
+   "file": "a050-1.json.bin",
+   "adhyaya": 50
+  },
+  {
+   "file": "a050-2.json.bin",
+   "adhyaya": 50
+  },
+  {
+   "file": "a051-1.json.bin",
+   "adhyaya": 51
+  },
+  {
+   "file": "a052-1.json.bin",
+   "adhyaya": 52
+  },
+  {
+   "file": "a052-2.json.bin",
+   "adhyaya": 52
+  },
+  {
+   "file": "a053-1.json.bin",
+   "adhyaya": 53
+  },
+  {
+   "file": "a053-2.json.bin",
+   "adhyaya": 53
+  },
+  {
+   "file": "a054-1.json.bin",
+   "adhyaya": 54
+  },
+  {
+   "file": "a054-2.json.bin",
+   "adhyaya": 54
+  },
+  {
+   "file": "a055-1.json.bin",
+   "adhyaya": 55
+  },
+  {
+   "file": "a055-2.json.bin",
+   "adhyaya": 55
+  },
+  {
+   "file": "a056-1.json.bin",
+   "adhyaya": 56
+  },
+  {
+   "file": "a056-2.json.bin",
+   "adhyaya": 56
+  },
+  {
+   "file": "a056-3.json.bin",
+   "adhyaya": 56
+  },
+  {
+   "file": "a057-1.json.bin",
+   "adhyaya": 57
+  },
+  {
+   "file": "a057-2.json.bin",
+   "adhyaya": 57
+  },
+  {
+   "file": "a057-3.json.bin",
+   "adhyaya": 57
+  },
+  {
+   "file": "a058-1.json.bin",
+   "adhyaya": 58
+  },
+  {
+   "file": "a058-2.json.bin",
+   "adhyaya": 58
+  },
+  {
+   "file": "a059-1.json.bin",
+   "adhyaya": 59
+  },
+  {
+   "file": "a059-2.json.bin",
+   "adhyaya": 59
+  },
+  {
+   "file": "a060-1.json.bin",
+   "adhyaya": 60
+  },
+  {
+   "file": "a060-2.json.bin",
+   "adhyaya": 60
+  },
+  {
+   "file": "a061-1.json.bin",
+   "adhyaya": 61
+  },
+  {
+   "file": "a061-2.json.bin",
+   "adhyaya": 61
+  },
+  {
+   "file": "a062-1.json.bin",
+   "adhyaya": 62
+  },
+  {
+   "file": "a062-2.json.bin",
+   "adhyaya": 62
+  },
+  {
+   "file": "a063-1.json.bin",
+   "adhyaya": 63
+  },
+  {
+   "file": "a063-2.json.bin",
+   "adhyaya": 63
+  },
+  {
+   "file": "a064-1.json.bin",
+   "adhyaya": 64
+  },
+  {
+   "file": "a065-1.json.bin",
+   "adhyaya": 65
+  },
+  {
+   "file": "a066-1.json.bin",
+   "adhyaya": 66
+  },
+  {
+   "file": "a066-2.json.bin",
+   "adhyaya": 66
+  },
+  {
+   "file": "a067-1.json.bin",
+   "adhyaya": 67
+  },
+  {
+   "file": "a068-1.json.bin",
+   "adhyaya": 68
+  },
+  {
+   "file": "a069-1.json.bin",
+   "adhyaya": 69
+  },
+  {
+   "file": "a070-1.json.bin",
+   "adhyaya": 70
+  },
+  {
+   "file": "a070-2.json.bin",
+   "adhyaya": 70
+  },
+  {
+   "file": "a071-1.json.bin",
+   "adhyaya": 71
+  },
+  {
+   "file": "a072-1.json.bin",
+   "adhyaya": 72
+  },
+  {
+   "file": "a073-1.json.bin",
+   "adhyaya": 73
+  },
+  {
+   "file": "a074-1.json.bin",
+   "adhyaya": 74
+  },
+  {
+   "file": "a075-1.json.bin",
+   "adhyaya": 75
+  },
+  {
+   "file": "a076-1.json.bin",
+   "adhyaya": 76
+  },
+  {
+   "file": "a077-1.json.bin",
+   "adhyaya": 77
+  },
+  {
+   "file": "a078-1.json.bin",
+   "adhyaya": 78
+  },
+  {
+   "file": "a079-1.json.bin",
+   "adhyaya": 79
+  },
+  {
+   "file": "a080-1.json.bin",
+   "adhyaya": 80
+  },
+  {
+   "file": "a080-2.json.bin",
+   "adhyaya": 80
+  },
+  {
+   "file": "a081-1.json.bin",
+   "adhyaya": 81
+  },
+  {
+   "file": "a081-2.json.bin",
+   "adhyaya": 81
+  },
+  {
+   "file": "a082-1.json.bin",
+   "adhyaya": 82
+  },
+  {
+   "file": "a083-1.json.bin",
+   "adhyaya": 83
+  },
+  {
+   "file": "a083-2.json.bin",
+   "adhyaya": 83
+  },
+  {
+   "file": "a083-3.json.bin",
+   "adhyaya": 83
+  },
+  {
+   "file": "a083-4.json.bin",
+   "adhyaya": 83
+  },
+  {
+   "file": "a084-1.json.bin",
+   "adhyaya": 84
+  },
+  {
+   "file": "a085-1.json.bin",
+   "adhyaya": 85
+  },
+  {
+   "file": "a086-1.json.bin",
+   "adhyaya": 86
+  },
+  {
+   "file": "a087-1.json.bin",
+   "adhyaya": 87
+  },
+  {
+   "file": "a088-1.json.bin",
+   "adhyaya": 88
+  },
+  {
+   "file": "a089-1.json.bin",
+   "adhyaya": 89
+  },
+  {
+   "file": "a090-1.json.bin",
+   "adhyaya": 90
+  },
+  {
+   "file": "a091-1.json.bin",
+   "adhyaya": 91
+  },
+  {
+   "file": "a092-1.json.bin",
+   "adhyaya": 92
+  },
+  {
+   "file": "a093-1.json.bin",
+   "adhyaya": 93
+  },
+  {
+   "file": "a094-1.json.bin",
+   "adhyaya": 94
+  },
+  {
+   "file": "a095-1.json.bin",
+   "adhyaya": 95
+  },
+  {
+   "file": "a096-1.json.bin",
+   "adhyaya": 96
+  },
+  {
+   "file": "a097-1.json.bin",
+   "adhyaya": 97
+  }
+ ]
+}

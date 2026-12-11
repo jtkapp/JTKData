@@ -1,0 +1,38 @@
+{
+ "id": "ephe",
+ "title": "Swiss Ephemeris (DE441, १८००–३६००)",
+ "ver": 1,
+ "note": "बाइनरी .se1 — JSON होइन। sepl=सूर्य-ग्रह, semo=चन्द्र; १८=१८००–२४००, २४=२४००–३०००, ३०=३०००–३६००",
+ "parts": [
+  {
+   "file": "semo_18.se1",
+   "bytes": 1304771,
+   "sha1": "3c21b0657bf073f76bb7d7e40f96992d77dfea5a"
+  },
+  {
+   "file": "semo_24.se1",
+   "bytes": 1308128,
+   "sha1": "b700a6e4b1d08df3159bd16e5a59b76600979692"
+  },
+  {
+   "file": "semo_30.se1",
+   "bytes": 1312194,
+   "sha1": "b8ce6bcaea3094fde9af0e57a1b362557f600b50"
+  },
+  {
+   "file": "sepl_18.se1",
+   "bytes": 484061,
+   "sha1": "dee824e9a78eb890d94bcfb036f3c5dccba5a48d"
+  },
+  {
+   "file": "sepl_24.se1",
+   "bytes": 483414,
+   "sha1": "fa4f497144a60a226665dd0c477a8e0e4228b135"
+  },
+  {
+   "file": "sepl_30.se1",
+   "bytes": 484363,
+   "sha1": "74f88fff7d6a14b69e153f1e85d22e9dba935541"
+  }
+ ]
+}
