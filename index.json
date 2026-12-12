@@ -37,9 +37,9 @@
   {
    "id": "phala",
    "title": "फलादेश (ताला लगाएको .bin) — एपको APK को प्रतिलाई कुञ्जी-अनुसार बदल्छ",
-   "ver": 3,
+   "ver": 4,
    "files": 60,
-   "bytes": 150612,
+   "bytes": 163042,
    "manifest": "phala/manifest.json"
   },
   {
@@ -69,9 +69,9 @@
   {
    "id": "yogini",
    "title": "योगिनी दशा र अन्तर्दशा फल",
-   "ver": 3,
+   "ver": 4,
    "files": 2,
-   "bytes": 10387,
+   "bytes": 13613,
    "manifest": "yogini/manifest.json"
   }
  ]

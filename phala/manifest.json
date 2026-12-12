@@ -1,7 +1,7 @@
 {
  "id": "phala",
  "title": "फलादेश (ताला लगाएको .bin) — एपको APK को प्रतिलाई कुञ्जी-अनुसार बदल्छ",
- "ver": 3,
+ "ver": 4,
  "autolist": true,
  "note": "यहाँ केवल Vault ले बनाएको .bin राख्ने (phala/graha_bhava.json.bin, phala/text/*.json.bin …)। सादा .json नराख्ने — एपले मान्दैन र सार्वजनिक हुन्छ।",
  "parts": [
@@ -22,8 +22,8 @@
   },
   {
    "file": "dasha_yogini.json.bin",
-   "bytes": 3022,
-   "sha1": "9173de1a9f557f23ee4317be62f1d811c93eb706"
+   "bytes": 15452,
+   "sha1": "b45ca0cf56136b6aaa6ac94d8845ad85ece733ad"
   },
   {
    "file": "drishti_bhava.json.bin",
