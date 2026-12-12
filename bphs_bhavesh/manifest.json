@@ -1,40 +1,40 @@
 {
  "id": "bphs_bhavesh",
  "title": "भावेश फल (भावेश × भाव) — श्लोक, अर्थ, व्याख्या",
- "ver": 3,
+ "ver": 4,
  "autolist": true,
  "schema": "phal[<भावेश-भाव>-<स्थित-भाव>] = {s(श्लोक), a, v, src}",
  "note": "१४४ मध्ये १४२ मात्र · सबै भाग Vault ले ताला लगाएको .bin (नाम: <फायल>.json.bin)",
  "parts": [
   {
    "file": "b01.json.bin",
-   "bytes": 14084,
-   "sha1": "52095feaae2427db193e750a558cce61eedbb937"
+   "bytes": 14074,
+   "sha1": "d7031ef890881dbbefa68ed5ed9c16799bc28af1"
   },
   {
    "file": "b02.json.bin",
-   "bytes": 12676,
-   "sha1": "c5519f29abdff6a7c48e9cf1d5fd47f6dfb5191b"
+   "bytes": 12675,
+   "sha1": "6714bf415b325e741e13f7ceadf6c4bae66327d5"
   },
   {
    "file": "b03.json.bin",
-   "bytes": 12774,
-   "sha1": "ed5601d62857d5f69d802b9c6449c088214ffe5f"
+   "bytes": 12773,
+   "sha1": "56db74256b7a6d011e9c5ac81ac9002c738ef149"
   },
   {
    "file": "b04.json.bin",
-   "bytes": 13234,
-   "sha1": "ddf2c91d7f10148ec3bdfbbb46f1a082410260dd"
+   "bytes": 13226,
+   "sha1": "132515bfd1c5b2d8f73dde2fa1d97a8647af252e"
   },
   {
    "file": "b05.json.bin",
-   "bytes": 13334,
-   "sha1": "fdecada0bf52465e3621ec9d1980762e7e256181"
+   "bytes": 13325,
+   "sha1": "631c31a6fc9da3f7ac66cddfb8b081512032501e"
   },
   {
    "file": "b06.json.bin",
    "bytes": 1121,
-   "sha1": "fa7c9e392affecad074ba8ae659661ced1fea622"
+   "sha1": "37afa9db23f1ac0b9b84a827a6c0f1ca0a5fd48d"
   }
  ]
 }

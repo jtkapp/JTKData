@@ -5,17 +5,17 @@
   {
    "id": "bphs",
    "title": "बृहत् पाराशर होरा शास्त्र — श्लोक, अर्थ, व्याख्या",
-   "ver": 3,
+   "ver": 4,
    "files": 151,
-   "bytes": 1459286,
+   "bytes": 1459084,
    "manifest": "bphs/manifest.json"
   },
   {
    "id": "bphs_bhavesh",
    "title": "भावेश फल (भावेश × भाव) — श्लोक, अर्थ, व्याख्या",
-   "ver": 3,
+   "ver": 4,
    "files": 6,
-   "bytes": 67223,
+   "bytes": 67194,
    "manifest": "bphs_bhavesh/manifest.json"
   },
   {
@@ -37,9 +37,9 @@
   {
    "id": "phala",
    "title": "फलादेश (ताला लगाएको .bin) — एपको APK को प्रतिलाई कुञ्जी-अनुसार बदल्छ",
-   "ver": 2,
+   "ver": 3,
    "files": 60,
-   "bytes": 150615,
+   "bytes": 150612,
    "manifest": "phala/manifest.json"
   },
   {
@@ -53,9 +53,9 @@
   {
    "id": "samudrik",
    "title": "सामुद्रिक शास्त्र — अङ्ग-लक्षण र फल",
-   "ver": 3,
+   "ver": 4,
    "files": 4,
-   "bytes": 23237,
+   "bytes": 23236,
    "manifest": "samudrik/manifest.json"
   },
   {
