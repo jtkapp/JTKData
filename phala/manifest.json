@@ -1,7 +1,7 @@
 {
  "id": "phala",
  "title": "फलादेश (ताला लगाएको .bin) — एपको APK को प्रतिलाई कुञ्जी-अनुसार बदल्छ",
- "ver": 7,
+ "ver": 8,
  "autolist": true,
  "note": "यहाँ केवल Vault ले बनाएको .bin राख्ने (phala/graha_bhava.json.bin, phala/text/*.json.bin …)। सादा .json नराख्ने — एपले मान्दैन र सार्वजनिक हुन्छ।",
  "parts": [
@@ -61,6 +61,16 @@
    "sha1": "8d70c978586c15f594a1bf34d38669e6a98093d8"
   },
   {
+   "file": "kp_ayu_rog.json.bin",
+   "bytes": 2520,
+   "sha1": "6abe02f7d87e6695424e0fecc1d5dd7f817ad3fd"
+  },
+  {
+   "file": "kp_book_niyam.json.bin",
+   "bytes": 2446,
+   "sha1": "3a16453c9ed76e7e79a56486d2a23fc3cd3e2487"
+  },
+  {
    "file": "kp_csl_mean.json.bin",
    "bytes": 4867,
    "sha1": "3ad81abb21d1848e97f5e03cf7fc50a9050c2cdd"
@@ -74,6 +84,11 @@
    "file": "kp_planet_house.json.bin",
    "bytes": 5266,
    "sha1": "8115a99464f611588178341a903feb59377e220d"
+  },
+  {
+   "file": "kp_sadhetin.json.bin",
+   "bytes": 3212,
+   "sha1": "655fe9e904a935b8caf850968efb17308cc56304"
   },
   {
    "file": "kp_topics_core.json.bin",
