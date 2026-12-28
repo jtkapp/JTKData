@@ -1,7 +1,7 @@
 {
  "id": "phala",
  "title": "फलादेश (ताला लगाएको .bin) — एपको APK को प्रतिलाई कुञ्जी-अनुसार बदल्छ",
- "ver": 12,
+ "ver": 13,
  "autolist": true,
  "note": "यहाँ केवल Vault ले बनाएको .bin राख्ने (phala/graha_bhava.json.bin, phala/text/*.json.bin …)। सादा .json नराख्ने — एपले मान्दैन र सार्वजनिक हुन्छ।",
  "parts": [
@@ -129,6 +129,11 @@
    "file": "kp_vidhi.json.bin",
    "bytes": 2613,
    "sha1": "aae665806f2e8f341b95246abfb01beb0c1f4c59"
+  },
+  {
+   "file": "kp_vistrit.json.bin",
+   "bytes": 1108,
+   "sha1": "3d4c742025b310c6c476e10e90d3347505e2cd92"
   },
   {
    "file": "kp_yuti.json.bin",
