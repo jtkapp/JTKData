@@ -37,9 +37,9 @@
   {
    "id": "phala",
    "title": "फलादेश (ताला लगाएको .bin) — एपको APK को प्रतिलाई कुञ्जी-अनुसार बदल्छ",
-   "ver": 11,
-   "files": 72,
-   "bytes": 211667,
+   "ver": 12,
+   "files": 73,
+   "bytes": 224110,
    "manifest": "phala/manifest.json"
   },
   {
