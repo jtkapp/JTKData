@@ -1,7 +1,7 @@
 {
  "id": "swapna",
  "title": "स्वप्न फल — स्वप्नकमलाकर र पारम्परिक",
- "ver": 3,
+ "ver": 4,
  "autolist": true,
  "schema": "meta{vishaya[],vastu[]}; shastra=नियम/विषयगत श्लोक(vishaya,artha,mula,khanda,slok); phal=सपना-फल(sapana,phal,artha,vastu[],mula,khanda,slok,granth); paramparik=(sapana,phal,vastu[])",
  "parts": [
@@ -12,8 +12,18 @@
   },
   {
    "file": "paramparik-01.json.bin",
-   "bytes": 3997,
-   "sha1": "21be84c970f1a177cf3f30be1bba1f923b14823d"
+   "bytes": 3885,
+   "sha1": "48a024778b2c1e8867ee66f889ce49dc208cfba8"
+  },
+  {
+   "file": "paramparik-02.json.bin",
+   "bytes": 10603,
+   "sha1": "2a844509b312ac67f89f1e50050efddec6a21f0d"
+  },
+  {
+   "file": "paramparik-03.json.bin",
+   "bytes": 10128,
+   "sha1": "cbaa48cc3b8213aa69ff4cc9abc218d3f202925b"
   },
   {
    "file": "phal-01.json.bin",
